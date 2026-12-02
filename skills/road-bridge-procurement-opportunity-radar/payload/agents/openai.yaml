@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "公路桥梁招投标采购机会雷达"
+display_name_en: "Road Bridge Procurement Radar"
+short_description: "查询公路桥梁领域招投标采购机会"
+description: "查询公路工程建设、改扩建、养护、路基路面、桥梁隧道、交通安全设施和机电通信等领域招投标采购机会，按工程范围、建设内容、资质、工期、养护期限或交付和金额口径整理。"
+default_prompt: "使用 $road-bridge-procurement-opportunity-radar 查询公路桥梁招投标采购机会，并保留工程范围、建设内容、资质、工期、养护期限或交付和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天公路桥梁领域招投标采购项目，先看第1页。"
+  - "查广东桥梁新建、加固养护、交安和机电采购机会。"
+  - "分析近6个月公路桥梁项目中标线索，说明桥梁工程范围、采购阶段、资质、工期或交付和金额口径。"
+examples_en:
+  - "Find nationwide road and bridge procurement tenders from the past 30 days, starting with page one."
+  - "Find bridge construction, strengthening, maintenance, safety, and electromechanical procurement opportunities in Guangdong."
+  - "Analyze six months of road and bridge procurement awards by scope, procurement stage, qualifications, schedule or delivery, and amount basis."
+interface:
+  display_name: "公路桥梁招投标采购机会雷达"
+  short_description: "查询公路桥梁领域招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $road-bridge-procurement-opportunity-radar 查询公路桥梁招投标采购机会。"
